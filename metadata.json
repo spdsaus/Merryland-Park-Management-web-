@@ -1,0 +1,6 @@
+{
+  "name": "UV Parks",
+  "description": "Dedicated park management software developed by United Vision for organizing hut reservations, customer records, staff, payments, and daily expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
