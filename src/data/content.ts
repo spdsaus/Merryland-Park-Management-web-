@@ -51,6 +51,7 @@ export interface LocalizedContent {
   hero: {
     headline: string;
     subheadline: string;
+    startNowCta: string;
     primaryCta: string;
     secondaryCta: string;
     previewLabel: string;
@@ -136,6 +137,7 @@ export const CONTENT: Record<Language, LocalizedContent> = {
       headline: 'أدر منتزهك بكل سهولة.',
       subheadline:
         'نظام UV Parks من تطوير United Vision يساعد أصحاب ومديري المنتزهات على تنظيم حجوزات الأكواخ، سجلات العملاء، شؤون الموظفين، المدفوعات، والمصاريف اليومية في مكان واحد واضح وبسيط.',
+      startNowCta: 'ابدأ الآن',
       primaryCta: 'استكشف النظام',
       secondaryCta: 'تواصل معنا',
       previewLabel: 'معاينة حية لواجهة إدارة المنتزه اليومية',
@@ -361,6 +363,7 @@ export const CONTENT: Record<Language, LocalizedContent> = {
       headline: 'Manage Your Park Easily.',
       subheadline:
         'Developed by United Vision, UV Parks helps park owners and managers organize hut reservations, customer records, employees, payments, and daily expenses in one simple system.',
+      startNowCta: 'Start now',
       primaryCta: 'Explore the System',
       secondaryCta: 'Contact Us',
       previewLabel: 'Live preview of the daily park operations workspace',

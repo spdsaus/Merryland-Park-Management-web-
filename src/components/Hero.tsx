@@ -1,4 +1,4 @@
-import { ArrowDown, ExternalLink } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, ExternalLink } from 'lucide-react';
 import { LIVE_APP_URL, type LocalizedContent } from '../data/content';
 import type { Language } from '../utils/uvParksLogic';
 import { AppScreenPreview } from './AppScreenPreview';
@@ -23,8 +23,18 @@ export function Hero({ content, lang }: HeroProps) {
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
             <a
-              href="#system-preview"
+              href={LIVE_APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#0F5132] text-white text-sm sm:text-base font-medium hover:bg-[#0B3D26] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F5132]"
+            >
+              <span>{content.startNowCta}</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
+
+            <a
+              href="#system-preview"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-[#D1D5DB] bg-white text-[#111827] text-sm sm:text-base font-medium hover:bg-[#F3F4F6] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F5132]"
             >
               <span>{content.primaryCta}</span>
               <ArrowDown className="w-4 h-4" />
